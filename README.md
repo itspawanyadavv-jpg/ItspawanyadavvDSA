@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0152-maximum-product-subarray) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0070-climbing-stairs) |
 | [0227-basic-calculator-ii](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0273-integer-to-english-words) |
 | [0382-linked-list-random-node](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0382-linked-list-random-node) |
@@ -741,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/itspawanyadavv-jpg/ItspawanyadavvDSA/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
